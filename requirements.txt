@@ -1,0 +1,6 @@
+# Suggested environment for the revised notebook (untested with original data)
+tensorflow>=2.15,<2.17
+numpy<2
+matplotlib
+scikit-learn
+jupyter
